@@ -1,5 +1,6 @@
 import React, {useState} from 'react'; 
 import Dropzone from './Dropzone'; 
+import ExportButton from './ExportButton';
 
 
 export function ReceiptZone() {
@@ -16,6 +17,7 @@ export function ReceiptZone() {
                     </li>
                 ))}
             </ul>
+            <ExportButton receiptList={receiptList} /> 
         </div>
     );
 }
