@@ -10,7 +10,7 @@ function myDropzone() {
 
   return (
     <div {...getRootProps()}>
-      <input {...getRootInputProps()} />
+      <input {...getInputProps()} />
       {isDragActive ? (
         <p>Drop your files here...</p>
       ) : (
